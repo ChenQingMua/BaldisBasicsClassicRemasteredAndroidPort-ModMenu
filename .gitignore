@@ -1,0 +1,29 @@
+# Build output
+*.dex
+*.so
+*.o
+*.zip
+
+# Build directory
+build/
+stage/
+obj/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.user
+*.suo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+
+# Temp
+*.tmp
+*.bak
